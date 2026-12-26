@@ -128,6 +128,8 @@ How the numbers were found or converted plays no role in the proofs: Lean checks
 - A traversal of all constants of the library finds only the axioms `propext`, `Classical.choice` and `Quot.sound`.
 - Each module was checked again in the kernel with `lake env leanchecker <module>`. This needs up to about 6 GB of memory for the largest certificate modules, so run them one at a time.
 
-## License of the certificate data
+## License
 
-`OneStarData`, `CData1` and `CData2` are conversions of the certificate files of the [paper's repository](https://github.com/feixukeji/dodecagonal-quasicrystal-ground-state) (by Xulei Sun, Apache License 2.0) into Lean, with the rational numbers brought to a common denominator. The text of that license is in [LICENSE-certificates](LICENSE-certificates).
+The code in this repository is licensed under the [Apache License 2.0](LICENSE).
+
+`OneStarData`, `CData1` and `CData2` are conversions of the certificate files of the [paper's repository](https://github.com/feixukeji/dodecagonal-quasicrystal-ground-state) (by Xulei Sun, also Apache License 2.0) into Lean, with the rational numbers brought to a common denominator.
